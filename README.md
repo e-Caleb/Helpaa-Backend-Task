@@ -51,3 +51,10 @@ Add unit and integration tests
 Persist data using a production-grade database (e.g. PostgreSQL)
 
 Add pagination and filtering for errands
+
+WHAT I WOULD HAVE DONE BETTER IF I HADD ENNOUGH TIME
+1. API Documentation with Swagger (OpenAPI)
+I would integrate Swagger to provide interactive API documentation, making it easier for other developers to understand, test, and consume the endpoints without relying on external tools like Postman.
+
+2. Pagination for Fetching Errands
+For scalability, I would add pagination to the GET /errands endpoint to handle large datasets efficiently.
